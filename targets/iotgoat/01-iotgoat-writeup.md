@@ -99,8 +99,11 @@ Combined with F4 (crackable root hash) this yields remote root over SSH.
 root:$1$Jl7H1VOG$Wgw2F/C.nLNTC.4pwDa4H1:...
 iotgoatuser:$1$79bz0K8z$Ii6Q/if83F1QodGmkb4Ah.:...
 ```
-Both use **`$1$` = MD5-crypt**, long broken and fast to brute-force with
-`john`/`hashcat` (`--format=md5crypt`). `root` has a set (non-disabled) password.
+Both use **`$1$` = MD5-crypt**, a fast, low-cost scheme. `root` has a set
+(non-disabled) password. A full **rockyou** (14.3M) run with `john --format=md5crypt`
+did **not** recover either plaintext, so the passwords themselves are non-trivial —
+but MD5-crypt's low iteration cost still exposes them to larger wordlists, rule-based
+mutation, or GPU cracking; the scheme is the weakness.
 - **Fix:** disable `root` password (`!`/`*`); use a strong KDF (`$6$` SHA-512 / yescrypt);
   ship no default credentials.
 
