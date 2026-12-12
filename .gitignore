@@ -7,3 +7,9 @@
 *.squashfs
 *.jffs2
 *.ubi
+
+# tool session artifacts (must never be committed)
+iotgoat.*
+*.rec
+*.pot
+*.log

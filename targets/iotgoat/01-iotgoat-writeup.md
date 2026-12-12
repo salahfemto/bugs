@@ -124,10 +124,17 @@ Base OpenWrt 18.06.2 is end-of-life; bundled components are from 2017–2018.
 Not applicable — IoTGoat is OWASP's intentionally vulnerable training firmware; every
 finding above is planted by design. No third party is affected.
 
-## 8. Method summary (reusable)
+## 8. Dynamic analysis (deferred)
+Static review above is complete. Live emulation was prepared but deferred: `qemu`
+has no Homebrew bottle on this Intel macOS 15 (Tier-3) host and a from-source build
+was not pursued. `run-qemu.sh` boots the image on any host with a working qemu; the
+intended validation is to connect to the **unauthenticated** telnet backdoor
+(`host:65534 → 192.168.1.1:65534`) and confirm **F2** live, without credentials.
+
+## 9. Method summary (reusable)
 `download → hash → file → parse MBR → dd partition → file → unsquashfs →
 triage (passwd/shadow, rc.local, init.d, configs) → grep exec sinks → strings on
 suspicious binaries → version/CVE cross-reference`.
 
-## 9. References
+## 10. References
 - OWASP IoTGoat project & challenge list: https://github.com/OWASP/IoTGoat
