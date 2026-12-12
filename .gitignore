@@ -1,0 +1,9 @@
+# Never commit firmware binaries or extracted trees
+**/firmware/
+**/extracted/
+*.bin
+*.img
+*.img.gz
+*.squashfs
+*.jffs2
+*.ubi
