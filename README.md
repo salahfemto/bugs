@@ -21,6 +21,7 @@ own, or weaponizing results against live third-party devices.
 | #  | Target        | Type                      | Focus                                   | Status         |
 |----|---------------|---------------------------|-----------------------------------------|----------------|
 | 01 | OWASP IoTGoat | Training firmware (legal) | Cmd injection (root), backdoor, weak creds, old CVEs | ✅ [writeup](targets/iotgoat/01-iotgoat-writeup.md) |
+| 02 | DVRF (Linksys E1550, MIPS) | Training firmware (legal) | Stack/heap BOF, UAF, remote BOF & command injection | ✅ [writeup](targets/dvrf/02-dvrf-writeup.md) |
 
 ## Roadmap
 
