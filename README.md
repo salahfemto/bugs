@@ -30,6 +30,7 @@ obtain the target from its original source.
 |----|--------|------|-------|--------|
 | 01 | [OWASP IoTGoat](targets/iotgoat/01-iotgoat-writeup.md) (x86, OpenWrt) | Training firmware | Command injection as root, persistent backdoor, root SSH, weak MD5 creds, outdated components | ✅ |
 | 02 | [DVRF](targets/dvrf/02-dvrf-writeup.md) (Linksys E1550, MIPS) | Training firmware | Stack/heap BOF, use-after-free, remote `sprintf` overflow & command injection | ✅ |
+| 03 | [OpenWrt 21.02.0](targets/openwrt-archer-c7/03-openwrt-archer-c7-writeup.md) (TP-Link Archer C7 v2, MIPS) | **Real published firmware** | Component/SBOM → **known-CVE exposure** mapping (BusyBox, Dropbear, wolfSSL, hostapd/SAE), done with `fw-triage.sh` | ✅ |
 
 ## How I work
 
